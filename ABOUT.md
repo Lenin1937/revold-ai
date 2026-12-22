@@ -26,6 +26,17 @@ The live About page describes REVOLD AI as a financial-intelligence platform cov
 
 The live About page and llms.txt describe REVOLD AI by AIR RISE INC as an analytics platform for cryptocurrencies, stocks, and macro trends. The public GitHub pack keeps that product identity separate from REVOLD Blog (blog.revold.us) and from the network hub at revold.us.
 
+
+## Our goal
+
+Give readers market analytics for cryptocurrencies, stocks, and macro trends on the live site, with a public About pack that states the product is not investment advice.
+
+## Open to everyone
+
+These About pages are public and need no account. The live product site is at revold.app. Questions go to alert@revold.us. Content is informational only.
+
+Accessibility: [ACCESSIBILITY.md](ACCESSIBILITY.md) · [https://lenin1937.github.io/revold-ai/accessibility.html](https://lenin1937.github.io/revold-ai/accessibility.html)
+
 ## Where to go next
 
 | If you want | Go here |

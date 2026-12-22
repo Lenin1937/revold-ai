@@ -23,6 +23,8 @@ GitHub home: [github.com/Lenin1937/revold-ai](https://github.com/Lenin1937/revol
 | ai.txt | https://revold.app/ai.txt |
 | security.txt | https://revold.app/.well-known/security.txt |
 
+| Accessibility pages | https://lenin1937.github.io/revold-ai/accessibility.html |
+
 ## Network
 
 | Destination | URL |
@@ -35,6 +37,9 @@ GitHub home: [github.com/Lenin1937/revold-ai](https://github.com/Lenin1937/revol
 | AIR RISE pack | https://github.com/Lenin1937/airriseinc |
 | CORPIUS pack | https://github.com/Lenin1937/corpius |
 | Blog pack | https://github.com/Lenin1937/revold-blog |
+
+| Legal AI pack | https://github.com/Lenin1937/revold-legal-ai |
+| Legal AI Pages | https://lenin1937.github.io/revold-legal-ai/ |
 
 ## Social
 

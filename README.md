@@ -43,6 +43,21 @@ ABOUT.md         About Us and official-channel list
 BACKLINKS.md     Official public directory
 ```
 
+
+## Who we are
+
+REVOLD AI is the analytics product of AIR RISE INC. The live site is revold.app. These Pages keep that product identity separate from REVOLD Blog and from the network hub at revold.us.
+
+## Our goal
+
+Give readers market analytics for cryptocurrencies, stocks, and macro trends on the live site, with a public About pack that states the product is not investment advice.
+
+## Open to everyone
+
+These About pages are public and need no account. The live product site is at revold.app. Questions go to alert@revold.us. Content is informational only.
+
+Accessibility notes: [docs/accessibility.html](docs/accessibility.html) · [ACCESSIBILITY.md](ACCESSIBILITY.md)
+
 ## Security
 
 See [`SECURITY.md`](SECURITY.md). Report issues to `alert@revold.us`.
