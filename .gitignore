@@ -1,0 +1,26 @@
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+auth.json
+private_secrets/
+
+# Local / ops (never public)
+CONNECTIONS/
+*.log
+*.sql
+*.sql.gz
+*.dump
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+node_modules/
+vendor/
