@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/banner.jpg" alt="REVOLD AI — Finance Data, Models and Agents, Inference" width="920" />
+  <img src="assets/brand/banner.jpg" alt="REVOLD AI — revold.app" width="920" />
 </p>
 
 <p align="center">
