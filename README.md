@@ -41,6 +41,7 @@ assets/brand/    Current banner and logo
 docs/            GitHub Pages About site and architecture note
 ABOUT.md         About Us and official-channel list
 BACKLINKS.md     Official public directory
+ACCESSIBILITY.md Public accessibility notes
 ```
 
 
