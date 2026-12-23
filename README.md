@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner.jpg" />
-    <img src="assets/brand/banner.png" alt="REVOLD AI — revold.app" width="920" />
-  </picture>
+  <img src="assets/brand/banner.jpg" alt="REVOLD AI — revold.app" width="920" />
 </p>
 
 <p align="center">
@@ -77,7 +74,7 @@ An analytics platform for cryptocurrencies, stocks, and macro trends, with a foc
 ## What's in this repo
 
 ```text
-assets/brand/    Banner and logo; banner.png and logo.png have no dark plate
+assets/brand/    Current banner and logo; logo.png has no dark plate
 docs/            GitHub Pages About site and architecture note
 ABOUT.md         About Us and official-channel list
 BACKLINKS.md     Official public directory
