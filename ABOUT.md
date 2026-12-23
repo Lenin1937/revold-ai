@@ -5,7 +5,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/brand/banner.jpg" alt="REVOLD AI — Finance Data, Models and Agents, Inference" width="920" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/banner.jpg" />
+    <img src="assets/brand/banner.png" alt="REVOLD AI — revold.app" width="920" />
+  </picture>
 </p>
 
 REVOLD AI is the investment-analytics product of AIR RISE INC. The live site is revold.app. This repository is the public GitHub home: About, official backlinks, brand marks, and a high-level architecture note. Not investment advice.
