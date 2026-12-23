@@ -7,13 +7,12 @@ Users / agents
    │
    ▼
 HTTPS  https://revold.app
-   ├─ product, about, docs, blog, disclaimer
+   ├─ product, about, disclaimer
    ├─ /feed/  sitemap_index.xml
    └─ public catalogs (llms.txt, ai.txt)
    │
    ▼
 WordPress product site
-   ├─ public documentation
    └─ network links to AIR RISE INC, REVOLD Club, and REVOLD Blog
 ```
 

@@ -12,8 +12,7 @@ GitHub home: [github.com/Lenin1937/revold-ai](https://github.com/Lenin1937/revol
 | Home | https://revold.app/ |
 | About Us | https://revold.app/about-us/ |
 | Contact | https://revold.app/contact-us/ |
-| Blog | https://revold.app/blog/ |
-| Documentation | https://revold.app/docs/ |
+| REVOLD Blog | https://blog.revold.us/ |
 | Disclaimer | https://revold.app/disclaimer/ |
 | Privacy | https://revold.app/privacy-policy/ |
 | Terms | https://revold.app/terms-and-conditions/ |
